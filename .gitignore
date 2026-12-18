@@ -1,0 +1,8 @@
+kilo
+.DS_Store
+# scratch files
+scratch.c
+foo.c
+foo2.c
+test.txt
+kilo_backup_before_fix.c
